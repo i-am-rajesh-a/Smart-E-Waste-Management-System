@@ -1,0 +1,6 @@
+arn:aws:sns:us-east-1:422611019678:RedshiftSNS
+arn:aws:sns:us-east-1:422611019678:WasteRouteDriver_kavivikashasgmailcom
+arn:aws:sns:us-east-1:422611019678:Wasteroute_Driver_rajesh180206gmailcom
+arn:aws:sns:us-east-1:422611019678:Wasteroute_Driver_sabthagiriamudhagmailcom
+arn:aws:sns:us-east-1:422611019678:demo
+arn:aws:sns:us-east-1:422611019678:message.fifo

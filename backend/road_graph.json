@@ -1,0 +1,311 @@
+[
+  {
+    "connections": {
+      "Indiranagar": 4,
+      "Koramangala": 6,
+      "Whitefield": 15,
+      "Bellandur Dump Yard": 10
+    },
+    "streetName": "MG Road"
+  },
+  {
+    "connections": {
+      "Koramangala": 5,
+      "Whitefield": 10,
+      "Bellandur Dump Yard": 6,
+      "MG Road": 4
+    },
+    "streetName": "Indiranagar"
+  },
+  {
+    "connections": {
+      "Guindy 2nd Street": 2.5,
+      "Saveetha  College": 2.5
+    },
+    "streetName": "Sarathy Nagar"
+  },
+  {
+    "connections": {
+      "Perungudi Dump Yard": 4.5,
+      "Perungudi Estate": 2,
+      "Guindy Main Road": 3.5
+    },
+    "streetName": "Taramani Link Road"
+  },
+  {
+    "connections": {
+      "Indiranagar": 5,
+      "Whitefield": 12,
+      "Bellandur Dump Yard": 4,
+      "MG Road": 6
+    },
+    "streetName": "Koramangala"
+  },
+  {
+    "connections": {
+      "Indiranagar": 10,
+      "Koramangala": 12,
+      "Bellandur Dump Yard": 8,
+      "MG Road": 15
+    },
+    "streetName": "Whitefield"
+  },
+  {
+    "connections": {
+      "Besant Nagar Beach Road": 4,
+      "Perungudi Dump Yard": 8,
+      "Thiruvanmiyur RTO Road": 2.5
+    },
+    "streetName": "Velachery Main Road"
+  },
+  {
+    "connections": {
+      "Perungudi Dump Yard": 5
+    },
+    "streetName": "சென்னை பூங்கா"
+  },
+  {
+    "connections": {
+      "Dharavi Dump Yard": 8,
+      "Juhu Beach": 4,
+      "Dadar": 10,
+      "Bandra West": 7
+    },
+    "streetName": "Andheri East"
+  },
+  {
+    "connections": {
+      "Andheri East": 4,
+      "Dharavi Dump Yard": 7,
+      "Dadar": 9,
+      "Bandra West": 5
+    },
+    "streetName": "Juhu Beach"
+  },
+  {
+    "connections": {
+      "Pasur R.S. - Elumathur - Vellodu Road": 5
+    },
+    "streetName": "Chittood"
+  },
+  {
+    "connections": {},
+    "streetName": "Jawaharnagar Dump Yard"
+  },
+  {
+    "connections": {
+      "Hitec City": 5,
+      "Madhapur": 4,
+      "Banjara Hills": 3,
+      "Jawaharnagar Dump Yard": 14
+    },
+    "streetName": "Jubilee Hills"
+  },
+  {
+    "connections": {
+      "Guindy 2nd Street": 2.1,
+      "Guindy Main Road": 3.2,
+      "Taramani Link Road": 5
+    },
+    "streetName": "Saidapet West Street"
+  },
+  {
+    "connections": {
+      "விஆர் டெக்ஸ்டைல்ஸ்": 5
+    },
+    "streetName": "Kousika river"
+  },
+  {
+    "connections": {
+      "Andheri East": 7,
+      "Dharavi Dump Yard": 4,
+      "Juhu Beach": 5,
+      "Dadar": 6
+    },
+    "streetName": "Bandra West"
+  },
+  {
+    "connections": {
+      "Velachery Main Road": 4,
+      "Perungudi Dump Yard": 6.5,
+      "Adyar 1st Avenue": 1.5
+    },
+    "streetName": "Besant Nagar Beach Road"
+  },
+  {
+    "connections": {
+      "Jubilee Hills": 5,
+      "Madhapur": 2,
+      "Banjara Hills": 8,
+      "Jawaharnagar Dump Yard": 20
+    },
+    "streetName": "Hitec City"
+  },
+  {
+    "connections": {
+      "Bellandur Dump Yard": 5
+    },
+    "streetName": "Chirst University Yeshwantpur Campus"
+  },
+  {
+    "connections": {
+      "vellore dump": 5,
+      "Kousika river": 5
+    },
+    "streetName": "விஆர் டெக்ஸ்டைல்ஸ்"
+  },
+  {
+    "connections": {
+      "விஆர் டெக்ஸ்டைல்ஸ்": 5,
+      "C2- Race Course Police Station": 5
+    },
+    "streetName": "vellore dump"
+  },
+  {
+    "connections": {
+      "Perungudi Dump Yard": 9.5,
+      "Saidapet West": 1.2,
+      "Guindy Main Road": 2.5
+    },
+    "streetName": "Guindy 2nd Street"
+  },
+  {
+    "connections": {
+      "Velachery Main Road": 2.5,
+      "Perungudi Dump Yard": 5,
+      "OMR Toll Plaza": 3
+    },
+    "streetName": "Thiruvanmiyur RTO Road"
+  },
+  {
+    "connections": {
+      "Chirst University Yeshwantpur Campus": 5
+    },
+    "streetName": "Bellandur Dump Yard"
+  },
+  {
+    "connections": {},
+    "streetName": "Dharavi Dump Yard"
+  },
+  {
+    "connections": {
+      "Perungudi Dump Yard": 4,
+      "Adyar 1st Avenue": 5,
+      "Perungudi Estate": 1.5,
+      "Thiruvanmiyur RTO Road": 3
+    },
+    "streetName": "OMR Toll Plaza"
+  },
+  {
+    "connections": {
+      "Polur": 5
+    },
+    "streetName": "Sathya Cafe"
+  },
+  {
+    "connections": {
+      "Taramani Link Road": 3.5,
+      "Perungudi Dump Yard": 10,
+      "Saidapet West": 4,
+      "Guindy 2nd Street": 2.5
+    },
+    "streetName": "Guindy Main Road"
+  },
+  {
+    "connections": {
+      "Chittood": 5
+    },
+    "streetName": "Pasur R.S. - Elumathur - Vellodu Road"
+  },
+  {
+    "connections": {
+      "V": 5
+    },
+    "streetName": "C2- Race Course Police Station"
+  },
+  {
+    "connections": {
+      "Hitec City": 8,
+      "Jubilee Hills": 3,
+      "Madhapur": 7,
+      "Jawaharnagar Dump Yard": 15
+    },
+    "streetName": "Banjara Hills"
+  },
+  {
+    "connections": {
+      "Perungudi Dump Yard": 8,
+      "Adyar 1st Avenue": 2,
+      "Guindy 2nd Street": 1.2,
+      "Guindy Main Road": 4
+    },
+    "streetName": "Saidapet West"
+  },
+  {
+    "connections": {
+      "Hitec City": 2,
+      "Jubilee Hills": 4,
+      "Banjara Hills": 7,
+      "Jawaharnagar Dump Yard": 19
+    },
+    "streetName": "Madhapur"
+  },
+  {
+    "connections": {
+      "Sathya Cafe": 5
+    },
+    "streetName": "Polur"
+  },
+  {
+    "connections": {
+      "சென்னை பூங்கா": 5
+    },
+    "streetName": "Perungudi Dump Yard"
+  },
+  {
+    "connections": {
+      "Sarathy Nagar": 2.5
+    },
+    "streetName": "Saveetha  College"
+  },
+  {
+    "connections": {
+      "C2- Race Course Police Station": 5
+    },
+    "streetName": "V"
+  },
+  {
+    "connections": {
+      "Perungudi Dump Yard": 3,
+      "OMR Toll Plaza": 1.5,
+      "Taramani Link Road": 2
+    },
+    "streetName": "Perungudi Estate"
+  },
+  {
+    "connections": {
+      "OMR Toll Plaza": 5,
+      "Besant Nagar Beach Road": 1.5,
+      "Perungudi Dump Yard": 7,
+      "Saidapet West": 2
+    },
+    "streetName": "Adyar 1st Avenue"
+  },
+  {
+    "connections": {
+      "Saidapet West": 2,
+      "Guindy 2nd Street": 1.5,
+      "Guindy Main Road": 1
+    },
+    "streetName": "Driver Start"
+  },
+  {
+    "connections": {
+      "Andheri East": 10,
+      "Dharavi Dump Yard": 5,
+      "Juhu Beach": 9,
+      "Bandra West": 6
+    },
+    "streetName": "Dadar"
+  }
+]

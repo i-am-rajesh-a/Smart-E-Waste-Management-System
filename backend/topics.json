@@ -1,0 +1,19 @@
+{
+  "ResponseMetadata": {
+    "RequestId": "a0278198-e491-5929-95c3-e3be219fa07a"
+  },
+  "Topics": [
+    {
+      "TopicArn": "arn:aws:sns:us-east-1:422611019678:RedshiftSNS"
+    },
+    {
+      "TopicArn": "arn:aws:sns:us-east-1:422611019678:WasteRouteDriver_kavivikashasgmailcom"
+    },
+    {
+      "TopicArn": "arn:aws:sns:us-east-1:422611019678:demo"
+    },
+    {
+      "TopicArn": "arn:aws:sns:us-east-1:422611019678:message.fifo"
+    }
+  ]
+}
